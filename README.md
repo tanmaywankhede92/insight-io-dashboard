@@ -6,10 +6,10 @@ A robotics operations dashboard built for the ERIC Robotics Full Stack Developer
 
 ## Candidate Information
 
-- **Full Name:**
-- **Contact Number:**
-- **Email ID:**
-- **GitHub Username:**
+- **Full Name:** Tanmay Wankhede
+- **Contact Number:** 9372425968
+- **Email ID:** tanmaywankhede018@gmail.com
+- **GitHub Username:** tanmaywankhede92
 
 ---
 
@@ -84,12 +84,20 @@ README.md
 
 ---
 
+## Live Demo
+
+- **Frontend:** [https://insight-io-dashboard.netlify.app](https://insight-io-dashboard.netlify.app)
+- **Backend:** [https://insight-io-dashboard.onrender.com](https://insight-io-dashboard.onrender.com)
+- **Repository:** [https://github.com/tanmaywankhede92/insight-io-dashboard](https://github.com/tanmaywankhede92/insight-io-dashboard)
+
+---
+
 ## Installation
 
 **Frontend**
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/tanmaywankhede92/insight-io-dashboard.git
 cd frontend
 npm install
 npm run dev
@@ -105,13 +113,13 @@ npm install
 npm run dev
 ```
 
-The backend starts on `http://localhost:5000` (configured in `.env`).
+The backend starts on `http://localhost:3001` (configured in `.env`).
 
 ---
 
 ## Running the Project
 
-Start both servers in separate terminals. The frontend runs on port 5173 and proxies API requests to the backend on port 5000.
+Start both servers in separate terminals. The frontend runs on port 5173 and proxies API requests to the backend on port 3001.
 
 Mock data is generated automatically when `VITE_MOCK_ENABLED=true` (default). The dashboard will populate with simulated telemetry, alerts, and point cloud data without any robot or ROS connection. To disable mock mode, set `VITE_MOCK_ENABLED=false` in `frontend/.env`.
 
@@ -182,7 +190,7 @@ The layout prevents page-level scrolling on desktop — only individual panels s
 
 ## Demo Video
 
-*Demo video link — insert URL here*
+*Demo video link —  https://drive.google.com/file/d/1NsVYurd76r20R4Dy-LnQzuhjxcGRhx31/view?usp=sharing*
 
 ---
 
